@@ -1,0 +1,21 @@
+name = "ruochu-status"
+main = "src/index.js"
+compatibility_date = "2025-03-01"
+
+routes = [
+  { pattern = "status.ruochu.wiki", custom_domain = true }
+]
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+SITE_DOMAIN = "status.ruochu.wiki"
+IP_MODE = "cloudflare"
+SLOW_THRESHOLD_MS = "1500"
+
+# 部署前需先在 Cloudflare 创建 D1 数据库并填入 database_id，并通过 wrangler secret put MASTER_PASSWORD 设置管理员主密码
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "ruochu-status-db"
+# database_id = "待创建后填入"

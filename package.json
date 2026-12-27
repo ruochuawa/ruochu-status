@@ -1,0 +1,11 @@
+{
+  "name": "ruochu-status",
+  "version": "1.0.0",
+  "private": true,
+  "description": "服务状态监控与响应延迟看板 (Cloudflare Workers + D1 / Node.js 26 SQLite 双运行时)",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/status.test.mjs",
+    "preview": "node local-server.mjs"
+  }
+}
